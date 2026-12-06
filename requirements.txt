@@ -1,0 +1,10 @@
+
+pandas
+numpy
+matplotlib
+streamlit
+python-dotenv
+pydantic
+plotly
+groq
+openai
